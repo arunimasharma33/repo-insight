@@ -4,12 +4,9 @@
 
 ### Paste a GitHub link. Get an AI-generated architecture diagram, plain-English summary, and a chatbot that actually knows the codebase — in under a minute.
 
-<img src="screenshots/hero.png" alt="Repo Insight AI — analyzing a GitHub repository" width="880"/>
+<img src="screenshots/base.png" alt="Repo Insight AI — analyzing a GitHub repository" width="880"/>
 
 <br/>
-
-[![Live Demo](https://img.shields.io/badge/🚀_Live_Demo-visit-3ECF8E?style=for-the-badge)](https://your-live-demo-url.com)
-&nbsp;
 [![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)](https://fastapi.tiangolo.com/)
 [![Next.js](https://img.shields.io/badge/Next.js_14-black?style=for-the-badge&logo=nextdotjs&logoColor=white)](https://nextjs.org/)
 [![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
@@ -37,27 +34,38 @@ Every developer has opened a random repo and had no idea where to start reading.
 | 🕘 **History** | Every analysis is saved and reloads instantly — no re-processing |
 
 ## 📸 Screenshots
+### AI‑Generated Summary
+![Summary tab](screenshots/summary.png)
 
-<table>
-<tr>
-<td width="50%"><img src="screenshots/summary-tab.png" alt="Summary tab"/></td>
-<td width="50%"><img src="screenshots/architecture-diagram.png" alt="Architecture diagram"/></td>
-</tr>
-<tr>
-<td align="center"><em>AI-generated summary</em></td>
-<td align="center"><em>Auto-generated architecture diagram</em></td>
-</tr>
-<tr>
-<td width="50%"><img src="screenshots/qa-chat.png" alt="Q&A chat"/></td>
-<td width="50%"><img src="screenshots/history.png" alt="History page"/></td>
-</tr>
-<tr>
-<td align="center"><em>Grounded Q&A</em></td>
-<td align="center"><em>Saved history</em></td>
-</tr>
-</table>
+### Auto‑Generated Architecture Diagram
+![Architecture diagram](screenshots/arc.png)
 
-## 🛠️ Tech stack
+### Login Page
+![Login page](screenshots/login.png)
+
+### OTP Verification
+![OTP page](screenshots/otp.png)
+
+### Grounded Q&A
+![Q&A chat 1](screenshots/question1.png)
+![Q&A chat 2](screenshots/question2.png)
+
+### Comparison View
+![Compare 1](screenshots/compare1.png)
+![Compare 2](screenshots/compare2.png)
+
+### Saved History
+![History page](screenshots/history.png)
+
+### Walkthrough
+![Walkthrough page](screenshots/walk.png)
+
+---
+## Architecture
+![Architecture](screenshots/architecture.png)
+
+
+## Tech stack
 
 **Frontend** — Next.js 14 (App Router), TypeScript, Tailwind CSS, Mermaid.js
 **Backend** — FastAPI, SQLAlchemy, Pydantic
