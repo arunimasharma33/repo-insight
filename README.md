@@ -1,18 +1,14 @@
 <div align="center">
 
-# 🧠 Repo Insight AI
-
-### Paste a GitHub link. Get an AI-generated architecture diagram, plain-English summary, and a chatbot that actually knows the codebase — in under a minute.
-
-<img src="screenshots/base.png" alt="Repo Insight AI — analyzing a GitHub repository" width="880"/>
-
-<br/>
+# Repo Insight AI
 [![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)](https://fastapi.tiangolo.com/)
 [![Next.js](https://img.shields.io/badge/Next.js_14-black?style=for-the-badge&logo=nextdotjs&logoColor=white)](https://nextjs.org/)
 [![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
 [![Mistral AI](https://img.shields.io/badge/Mistral_AI-FA520F?style=for-the-badge&logo=mistralai&logoColor=white)](https://mistral.ai/)
 
-</div>
+### Paste a GitHub link. Get an AI-generated architecture diagram, plain-English summary, and a chatbot that actually knows the codebase — in under a minute.
+
+<img src="screenshots/main.png" alt="Repo Insight AI — analyzing a GitHub repository" width="880"/>
 
 ---
 
